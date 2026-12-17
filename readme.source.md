@@ -1,361 +1,360 @@
+```aura width=860 height=200
+ <div style={{
+ width: '100%', height: '100%', background: '#08080c',
+ display: 'flex', alignItems: 'center', fontFamily: 'Inter',
+ position: 'relative', overflow: 'hidden', borderRadius: 16,
+ border: '1px solid rgba(110,80,220,0.18)'
+}}>
 
-# 👋 Hi, I'm Ajith Kumar
+ <style>
+   {`
+     @keyframes float-slow {
+       0%, 100% { transform: translateX(0px); opacity: 0.8; }
+       50% { transform: translateX(350px); opacity: 1.2; }
+     }
+     @keyframes float-medium {
+       0%, 100% { transform: translateX(0px); opacity: 0.7; }
+       50% { transform: translateX(-250px); opacity: 1.1; }
+     }
+     @keyframes float-fast {
+       0%, 100% { transform: translateX(0px); opacity: 0.9; }
+       50% { transform: translateX(200px); opacity: 0.6; }
+     }
+     @keyframes float-diagonal {
+       0%, 100% { transform: translateX(0px); opacity: 0.75; }
+       50% { transform: translateX(300px); opacity: 1.0; }
+     }
+     @keyframes float-wave {
+       0%, 100% { transform: translateX(0px); opacity: 0.65; }
+       33% { transform: translateX(-160px); opacity: 0.9; }
+       66% { transform: translateX(80px); opacity: 1.0; }
+     }
+     @keyframes float-pulse {
+       0%, 100% { transform: scale(1); opacity: 0.8; }
+       50% { transform: scale(1.3); opacity: 0.4; }
+     }
+     #glow-1 { animation: float-slow 8s ease-in-out infinite; }
+     #glow-2 { animation: float-medium 12s ease-in-out infinite; }
+     #glow-3 { animation: float-fast 9s ease-in-out infinite; }
+     #glow-4 { animation: float-slow 11s ease-in-out infinite reverse; }
+     #glow-5 { animation: float-medium 14s ease-in-out infinite reverse; }
+     #glow-6 { animation: float-diagonal 10s ease-in-out infinite; }
+     #glow-7 { animation: float-wave 13s ease-in-out infinite; }
+     #glow-8 { animation: float-pulse 7s ease-in-out infinite; }
+   `}
+ </style>
 
-<div align="center">
+ <svg width="860" height="200" style={{ position: 'absolute', top: 0, left: 0 }}>
+   <defs>
+     <radialGradient id="g1" cx="50%" cy="50%" r="50%">
+       <stop offset="0%" stopColor="rgba(110,20,210,0.72)" />
+       <stop offset="40%" stopColor="rgba(90,15,180,0.35)" />
+       <stop offset="70%" stopColor="rgba(90,15,180,0)" />
+     </radialGradient>
+     <radialGradient id="g2" cx="50%" cy="50%" r="50%">
+       <stop offset="0%" stopColor="rgba(40,60,255,0.6)" />
+       <stop offset="45%" stopColor="rgba(30,50,200,0.25)" />
+       <stop offset="70%" stopColor="rgba(30,50,200,0)" />
+     </radialGradient>
+     <radialGradient id="g3" cx="50%" cy="50%" r="50%">
+       <stop offset="0%" stopColor="rgba(0,130,255,0.45)" />
+       <stop offset="50%" stopColor="rgba(0,100,220,0.18)" />
+       <stop offset="70%" stopColor="rgba(0,100,220,0)" />
+     </radialGradient>
+     <radialGradient id="g4" cx="50%" cy="50%" r="50%">
+       <stop offset="0%" stopColor="rgba(0,190,230,0.32)" />
+       <stop offset="70%" stopColor="rgba(0,190,230,0)" />
+     </radialGradient>
+     <radialGradient id="g5" cx="50%" cy="50%" r="50%">
+       <stop offset="0%" stopColor="rgba(90,30,200,0.38)" />
+       <stop offset="70%" stopColor="rgba(90,30,200,0)" />
+     </radialGradient>
+     <radialGradient id="g6" cx="50%" cy="50%" r="50%">
+       <stop offset="0%" stopColor="rgba(160,30,255,0.55)" />
+       <stop offset="45%" stopColor="rgba(130,20,220,0.22)" />
+       <stop offset="70%" stopColor="rgba(130,20,220,0)" />
+     </radialGradient>
+     <radialGradient id="g7" cx="50%" cy="50%" r="50%">
+       <stop offset="0%" stopColor="rgba(20,60,255,0.42)" />
+       <stop offset="50%" stopColor="rgba(10,40,200,0.16)" />
+       <stop offset="70%" stopColor="rgba(10,40,200,0)" />
+     </radialGradient>
+     <radialGradient id="g8" cx="50%" cy="50%" r="50%">
+       <stop offset="0%" stopColor="rgba(0,170,255,0.40)" />
+       <stop offset="50%" stopColor="rgba(0,130,220,0.15)" />
+       <stop offset="70%" stopColor="rgba(0,130,220,0)" />
+     </radialGradient>
+   </defs>
 
-### Frontend Developer | AWS Cloud Engineer
+   <ellipse id="glow-1" cx="180" cy="230" rx="260" ry="190" fill="url(#g1)" />
+   <ellipse id="glow-2" cx="300" cy="240" rx="220" ry="160" fill="url(#g2)" />
+   <ellipse id="glow-3" cx="420" cy="240" rx="180" ry="140" fill="url(#g3)" />
+   <ellipse id="glow-4" cx="550" cy="250" rx="150" ry="120" fill="url(#g4)" />
+   <ellipse id="glow-5" cx="750" cy="250" rx="130" ry="110" fill="url(#g5)" />
+   <ellipse id="glow-6" cx="300" cy="240" rx="180" ry="140" fill="url(#g6)" />
+   <ellipse id="glow-7" cx="490" cy="230" rx="220" ry="170" fill="url(#g7)" />
+   <ellipse id="glow-8" cx="590" cy="250" rx="150" ry="130" fill="url(#g8)" />
+ </svg>
 
-Building modern web experiences and scalable cloud solutions.
+ <div style={{
+   position: 'absolute', left: 48, top: 52, width: 96, height: 96,
+   borderRadius: 48, background: 'linear-gradient(135deg, #6622ee, #0088ff)',
+   display: 'flex', alignItems: 'center', justifyContent: 'center',
+ }}>
+   <img src={(github && github.user && github.user.avatarUrl) || 'https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png'} width={88} height={88} style={{ borderRadius: 44 }} />
+ </div>
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/ajit2-kumar-0202)
-[![Portfolio](https://img.shields.io/badge/Portfolio-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white)](https://github.com/ajit2-kumar-0202/my-portfolio)
-
+ <div style={{ display:'flex', flexDirection:'column', marginLeft:168, gap:8, zIndex: 10 }}>
+   <div style={{ display:'flex', fontSize:38, fontWeight:800, color:'#ffffff', letterSpacing:'-1px', lineHeight:1 }}>
+     {(github && github.user && (github.user.name || github.user.login)) || 'GitHub Developer'}
+   </div>
+   <div style={{ display:'flex', fontSize:15, color:'rgba(180,165,255,0.8)', fontWeight:400, letterSpacing:'0.3px' }}>
+     {(github && github.user && github.user.bio) || 'Full-Stack Engineer · Competitive Programmer · Open Source'}
+   </div>
+   <div style={{ display:'flex', gap:8, marginTop:6 }}>
+     {['React', 'TypeScript', 'Next.js', 'C++'].map(function(tag) {
+       return (
+         <div key={tag} style={{
+           display:'flex', padding:'4px 12px', borderRadius:20,
+           background:'rgba(80,40,220,0.18)', border:'1px solid rgba(100,70,240,0.32)',
+           color:'rgba(205,195,255,0.85)', fontSize:12, fontWeight:600,
+         }}>{tag}</div>
+       );
+     })}
+   </div>
+ </div>
 </div>
-
-```aura width=1000 height=340
-<>
-  <style>{`
-    @keyframes orbit {
-      from { transform: rotate(0deg); }
-      to { transform: rotate(360deg); }
-    }
-    @keyframes reverseOrbit {
-      from { transform: rotate(360deg); }
-      to { transform: rotate(0deg); }
-    }
-    @keyframes float {
-      0%, 100% { transform: translateY(0px); }
-      50% { transform: translateY(-13px); }
-    }
-    @keyframes glow {
-      0%, 100% { opacity: .3; }
-      50% { opacity: 1; }
-    }
-    #orbit1 {
-      transform-origin: 500px 170px;
-      animation: orbit 22s linear infinite;
-    }
-    #orbit2 {
-      transform-origin: 500px 170px;
-      animation: reverseOrbit 16s linear infinite;
-    }
-    #float1 { animation: float 4s ease-in-out infinite; }
-    #float2 { animation: float 5s ease-in-out infinite 1s; }
-    #pulse { animation: glow 3s ease-in-out infinite; }
-  `}</style>
-
-  <div style={{
-    width:"1000px",height:"340px",
-    background:"linear-gradient(130deg,#050816,#101B36,#071827)",
-    border:"1px solid #164E78",
-    borderRadius:"24px",
-    display:"flex",
-    flexDirection:"column",
-    justifyContent:"center",
-    alignItems:"center",
-    position:"relative",
-    overflow:"hidden",
-    gap:"12px"
-  }}>
-    <svg width="1000" height="340" viewBox="0 0 1000 340"
-      style={{position:"absolute",top:0,left:0}}>
-      <defs>
-        <radialGradient id="backgroundGlow">
-          <stop offset="0%" stopColor="#0EA5E9" stopOpacity=".22"/>
-          <stop offset="100%" stopColor="#0EA5E9" stopOpacity="0"/>
-        </radialGradient>
-        <linearGradient id="ringGradient">
-          <stop offset="0%" stopColor="#06B6D4"/>
-          <stop offset="50%" stopColor="#6366F1"/>
-          <stop offset="100%" stopColor="#06B6D4"/>
-        </linearGradient>
-      </defs>
-      <circle cx="500" cy="170" r="220" fill="url(#backgroundGlow)"/>
-      <g id="orbit1">
-        <ellipse cx="500" cy="170" rx="340" ry="100"
-          fill="none" stroke="url(#ringGradient)"
-          strokeWidth="1.5" opacity=".7"/>
-      </g>
-      <g id="orbit2">
-        <ellipse cx="500" cy="170" rx="270" ry="135"
-          fill="none" stroke="#38BDF8"
-          strokeWidth="1" strokeDasharray="5 12" opacity=".6"/>
-      </g>
-      <circle id="float1" cx="165" cy="110" r="7" fill="#22D3EE"/>
-      <circle id="float2" cx="830" cy="230" r="9" fill="#818CF8"/>
-      <circle id="pulse" cx="500" cy="170" r="150"
-        fill="none" stroke="#38BDF8" strokeWidth="1"/>
-    </svg>
-
-    <div style={{
-      color:"#38BDF8",fontSize:"14px",
-      letterSpacing:"6px",fontWeight:"bold"
-    }}>
-      WELCOME TO MY DIGITAL WORLD
-    </div>
-
-    <div style={{
-      color:"#FFFFFF",fontSize:"55px",
-      fontWeight:"bold",letterSpacing:"3px"
-    }}>
-      AJITH KUMAR
-    </div>
-
-    <div style={{
-      color:"#CBD5E1",fontSize:"20px",
-      letterSpacing:"2px"
-    }}>
-      FRONTEND ENGINEER  •  AWS CLOUD
-    </div>
-
-    <div style={{
-      width:"300px",height:"3px",
-      background:"linear-gradient(90deg,#06B6D4,#6366F1,#06B6D4)",
-      borderRadius:"10px"
-    }}/>
-
-    <div style={{color:"#94A3B8",fontSize:"15px"}}>
-      Code. Build. Deploy. Innovate.
-    </div>
-  </div>
-</>
 ```
 
----
+```aura width=860 height=140
+(function() {
+ var stats = [
+   { label: 'Repos', value: String((github && github.stats && github.stats.totalRepos) || 0), color: '#a78bfa' },
+   { label: 'Stars', value: String((github && github.stats && github.stats.totalStars) || 0), color: '#60a5fa' },
+   { label: 'Commits', value: String((github && github.stats && github.stats.totalCommits) || 0), color: '#f59e0b' },
+ ];
 
-## 👨‍💻 About Me
+ return (
+   <div style={{
+     width: '100%', height: '100%',
+     background: '#08080c',
+     display: 'flex', alignItems: 'center', justifyContent: 'center',
+     fontFamily: 'Inter', borderRadius: 16,
+     border: '1px solid rgba(110,80,220,0.18)',
+     position: 'relative', overflow: 'hidden',
+   }}>
 
-```aura width=900 height=160
-<>
-  <style>{`
-    @keyframes borderGlow {
-      0%,100% { opacity:.45; }
-      50% { opacity:1; }
-    }
-    #about-border { animation:borderGlow 3s ease-in-out infinite; }
-  `}</style>
-  <div style={{
-    width:"900px",height:"160px",
-    padding:"22px 30px",
-    boxSizing:"border-box",
-    background:"#0B1224",
-    border:"1px solid #164E78",
-    borderRadius:"18px",
-    display:"flex",flexDirection:"column",
-    justifyContent:"center",gap:"12px",
-    position:"relative"
-  }}>
-    <svg width="900" height="160" viewBox="0 0 900 160"
-      style={{position:"absolute",top:0,left:0}}>
-      <path id="about-border" d="M18 1 H882 Q899 1 899 18 V142 Q899 159 882 159 H18 Q1 159 1 142 V18 Q1 1 18 1"
-        fill="none" stroke="#38BDF8" strokeWidth="1.5"/>
-    </svg>
-    <div style={{color:"#38BDF8",fontSize:"22px",fontWeight:"bold"}}>
-      Building experiences, engineering solutions.
-    </div>
-    <div style={{color:"#CBD5E1",fontSize:"15px"}}>
-      Frontend development • Cloud engineering • DevOps exploration
-    </div>
-    <div style={{color:"#94A3B8",fontSize:"13px"}}>
-      Focused on clean interfaces, scalable systems and continuous learning.
-    </div>
-  </div>
-</>
+     <style>
+       {`
+         @keyframes float-slow {
+           0%, 100% { transform: translateX(0px); opacity: 0.8; }
+           50% { transform: translateX(350px); opacity: 1.2; }
+         }
+         @keyframes float-medium {
+           0%, 100% { transform: translateX(0px); opacity: 0.7; }
+           50% { transform: translateX(-250px); opacity: 1.1; }
+         }
+         @keyframes float-fast {
+           0%, 100% { transform: translateX(0px); opacity: 0.9; }
+           50% { transform: translateX(200px); opacity: 0.6; }
+         }
+         @keyframes float-diagonal {
+           0%, 100% { transform: translate(0px, 0px); opacity: 0.75; }
+           50% { transform: translate(120px, 30px); opacity: 1.0; }
+         }
+         @keyframes float-wave {
+           0%, 100% { transform: translateX(0px); opacity: 0.65; }
+           33% { transform: translateX(-160px); opacity: 0.9; }
+           66% { transform: translateX(80px); opacity: 1.0; }
+         }
+         @keyframes float-pulse {
+           0%, 100% { transform: scale(1); opacity: 0.8; }
+           50% { transform: scale(1.3); opacity: 0.4; }
+         }
+         #glow-1 { animation: float-slow 8s ease-in-out infinite; }
+         #glow-2 { animation: float-medium 12s ease-in-out infinite; }
+         #glow-3 { animation: float-fast 9s ease-in-out infinite; }
+         #glow-4 { animation: float-diagonal 10s ease-in-out infinite; }
+         #glow-5 { animation: float-wave 14s ease-in-out infinite; }
+       `}
+     </style>
+
+     <svg width="860" height="140" style={{ position: 'absolute', top: 0, left: 0 }}>
+       <defs>
+         <radialGradient id="g1" cx="50%" cy="50%" r="50%">
+           <stop offset="0%" stopColor="rgba(110,20,210,0.65)" />
+           <stop offset="45%" stopColor="rgba(80,15,170,0.28)" />
+           <stop offset="70%" stopColor="rgba(80,15,170,0)" />
+         </radialGradient>
+         <radialGradient id="g2" cx="50%" cy="50%" r="50%">
+           <stop offset="0%" stopColor="rgba(40,70,255,0.55)" />
+           <stop offset="45%" stopColor="rgba(20,50,200,0.22)" />
+           <stop offset="70%" stopColor="rgba(20,50,200,0)" />
+         </radialGradient>
+         <radialGradient id="g3" cx="50%" cy="50%" r="50%">
+           <stop offset="0%" stopColor="rgba(0,140,255,0.42)" />
+           <stop offset="70%" stopColor="rgba(0,140,255,0)" />
+         </radialGradient>
+         <radialGradient id="g4" cx="50%" cy="50%" r="50%">
+           <stop offset="0%" stopColor="rgba(0,195,235,0.30)" />
+           <stop offset="70%" stopColor="rgba(0,195,235,0)" />
+         </radialGradient>
+         <radialGradient id="g5" cx="50%" cy="50%" r="50%">
+           <stop offset="0%" stopColor="rgba(100,30,210,0.40)" />
+           <stop offset="70%" stopColor="rgba(100,30,210,0)" />
+         </radialGradient>
+       </defs>
+       <ellipse id="glow-1" cx="710" cy="150" rx="210" ry="150" fill="url(#g1)" />
+       <ellipse id="glow-2" cx="550" cy="140" rx="190" ry="140" fill="url(#g2)" />
+       <ellipse id="glow-3" cx="400" cy="130" rx="170" ry="130" fill="url(#g3)" />
+       <ellipse id="glow-4" cx="250" cy="140" rx="150" ry="120" fill="url(#g4)" />
+       <ellipse id="glow-5" cx="100" cy="150" rx="130" ry="110" fill="url(#g5)" />
+     </svg>
+
+     {stats.map(function(s, i) {
+       return (
+         <div key={s.label} style={{
+           flexGrow: 1, display: 'flex', flexDirection: 'column',
+           alignItems: 'center', justifyContent: 'center',
+           padding: '16px 8px',
+           borderRight: i < stats.length - 1 ? '1px solid rgba(255,255,255,0.06)' : 'none',
+           gap: 5,
+         }}>
+           <div style={{ display:'flex', fontSize:30, fontWeight:800, color:s.color, lineHeight:1 }}>
+             {s.value}
+           </div>
+           <div style={{ display:'flex', fontSize:11, color:'rgba(200,195,225,0.45)', fontWeight:600, letterSpacing:'1.5px' }}>
+             {s.label.toUpperCase()}
+           </div>
+         </div>
+       );
+     })}
+   </div>
+ );
+})()
 ```
 
-- 💻 2+ years of frontend development experience.
-- ⚛️ React.js, TypeScript, JavaScript and modern UI development.
-- ☁️ AWS EC2, S3, IAM, VPC and CloudWatch.
-- 🚀 Exploring Docker, Jenkins, GitHub Actions and CI/CD.
-- 🌊 Interested in WebGL, GLSL shaders and creative development.
+```aura width=860 height=168
+(function() {
+ var topLangs = (github && github.languages && github.languages.length > 0 ? github.languages.slice(0, 6).map(function(l) { return l.name; }) : ['TypeScript', 'React', 'Next.js', 'C++', 'Go', 'Rust']);
+ var categories = [
+   { title: 'Languages', color: '#a78bfa', items: topLangs },
+   { title: 'Frameworks', color: '#60a5fa', items: ['React Native', 'React', 'Next.js'] },
+ ];
 
----
+ return (
+   <div style={{
+     width: '100%', height: '100%',
+     background: '#08080c',
+     display: 'flex', flexDirection: 'column',
+     fontFamily: 'Inter', padding: '18px 32px', gap: 14,
+     borderRadius: 16, border: '1px solid rgba(110,80,220,0.18)',
+     position: 'relative', overflow: 'hidden',
+   }}>
 
-## 🛠️ Technology Stack
+     <style>
+       {`
+         @keyframes float-slow {
+           0%, 100% { transform: translateX(0px); opacity: 0.8; }
+           50% { transform: translateX(350px); opacity: 1.2; }
+         }
+         @keyframes float-medium {
+           0%, 100% { transform: translateX(0px); opacity: 0.7; }
+           50% { transform: translateX(-250px); opacity: 1.1; }
+         }
+         @keyframes float-fast {
+           0%, 100% { transform: translateX(0px); opacity: 0.9; }
+           50% { transform: translateX(200px); opacity: 0.6; }
+         }
+         @keyframes float-diagonal {
+           0%, 100% { transform: translate(0px, 0px); opacity: 0.75; }
+           50% { transform: translate(120px, 30px); opacity: 1.0; }
+         }
+         @keyframes float-wave {
+           0%, 100% { transform: translateX(0px); opacity: 0.65; }
+           33% { transform: translateX(-160px); opacity: 0.9; }
+           66% { transform: translateX(80px); opacity: 1.0; }
+         }
+         @keyframes float-pulse {
+           0%, 100% { transform: scale(1); opacity: 0.8; }
+           50% { transform: scale(1.3); opacity: 0.4; }
+         }
+         #glow-1 { animation: float-slow 9s ease-in-out infinite; }
+         #glow-2 { animation: float-medium 12s ease-in-out infinite; }
+         #glow-3 { animation: float-fast 8s ease-in-out infinite; }
+         #glow-4 { animation: float-diagonal 11s ease-in-out infinite reverse; }
+         #glow-5 { animation: float-wave 14s ease-in-out infinite reverse; }
+         #glow-6 { animation: float-pulse 6s ease-in-out infinite; }
+       `}
+     </style>
 
-### Frontend Development
+     <svg width="860" height="168" style={{ position: 'absolute', top: 0, left: 0 }}>
+       <defs>
+         <radialGradient id="g1" cx="50%" cy="50%" r="50%">
+           <stop offset="0%" stopColor="rgba(115,20,215,0.68)" />
+           <stop offset="42%" stopColor="rgba(85,15,175,0.30)" />
+           <stop offset="70%" stopColor="rgba(85,15,175,0)" />
+         </radialGradient>
+         <radialGradient id="g2" cx="50%" cy="50%" r="50%">
+           <stop offset="0%" stopColor="rgba(55,55,255,0.55)" />
+           <stop offset="45%" stopColor="rgba(35,45,210,0.22)" />
+           <stop offset="70%" stopColor="rgba(35,45,210,0)" />
+         </radialGradient>
+         <radialGradient id="g3" cx="50%" cy="50%" r="50%">
+           <stop offset="0%" stopColor="rgba(0,130,255,0.42)" />
+           <stop offset="50%" stopColor="rgba(0,100,220,0.16)" />
+           <stop offset="70%" stopColor="rgba(0,100,220,0)" />
+         </radialGradient>
+         <radialGradient id="g4" cx="50%" cy="50%" r="50%">
+           <stop offset="0%" stopColor="rgba(0,185,240,0.32)" />
+           <stop offset="70%" stopColor="rgba(0,185,240,0)" />
+         </radialGradient>
+         <radialGradient id="g5" cx="50%" cy="50%" r="50%">
+           <stop offset="0%" stopColor="rgba(100,25,205,0.42)" />
+           <stop offset="70%" stopColor="rgba(100,25,205,0)" />
+         </radialGradient>
+         <radialGradient id="g6" cx="50%" cy="50%" r="50%">
+           <stop offset="0%" stopColor="rgba(60,80,255,0.35)" />
+           <stop offset="70%" stopColor="rgba(60,80,255,0)" />
+         </radialGradient>
+       </defs>
+       <ellipse id="glow-1" cx="170" cy="168" rx="260" ry="170" fill="url(#g1)" />
+       <ellipse id="glow-2" cx="320" cy="178" rx="220" ry="140" fill="url(#g2)" />
+       <ellipse id="glow-3" cx="460" cy="178" rx="190" ry="130" fill="url(#g3)" />
+       <ellipse id="glow-4" cx="590" cy="188" rx="160" ry="110" fill="url(#g4)" />
+       <ellipse id="glow-5" cx="750" cy="188" rx="140" ry="100" fill="url(#g5)" />
+       <ellipse id="glow-6" cx="420" cy="138" rx="100" ry="80" fill="url(#g6)" />
+     </svg>
 
-<div align="center">
-
-![Frontend](https://skillicons.dev/icons?i=react,ts,js,html,css,vite,redux,materialui)
-
-</div>
-
-### Cloud & DevOps
-
-<div align="center">
-
-![Cloud](https://skillicons.dev/icons?i=aws,docker,jenkins,githubactions,linux,git,github,terraform)
-
-</div>
-
-### Tools
-
-<div align="center">
-
-![Tools](https://skillicons.dev/icons?i=vscode,postman,nodejs,npm,figma)
-
-</div>
-
----
-
-## ☁️ Cloud & Engineering
-
-```aura width=900 height=230
-<>
-  <style>{`
-    @keyframes dataFlow {
-      from { stroke-dashoffset:100; }
-      to { stroke-dashoffset:0; }
-    }
-    #flow1,#flow2 {
-      stroke-dasharray:8 8;
-      animation:dataFlow 4s linear infinite;
-    }
-    @keyframes nodeGlow {
-      0%,100% { opacity:.5; }
-      50% { opacity:1; }
-    }
-    #cloudNode { animation:nodeGlow 2.5s infinite; }
-  `}</style>
-  <div style={{
-    width:"900px",height:"230px",
-    background:"linear-gradient(120deg,#081426,#111C35)",
-    border:"1px solid #164E78",borderRadius:"18px",
-    display:"flex",flexDirection:"column",
-    alignItems:"center",justifyContent:"center",gap:"17px",
-    position:"relative"
-  }}>
-    <div style={{color:"#38BDF8",fontSize:"21px",fontWeight:"bold"}}>
-      CLOUD ENGINEERING WORKFLOW
-    </div>
-    <svg width="820" height="110" viewBox="0 0 820 110">
-      <path id="flow1" d="M120 52 H700"
-        fill="none" stroke="#38BDF8" strokeWidth="2"/>
-      <g id="cloudNode">
-        <rect x="10" y="17" width="145" height="70" rx="12"
-          fill="#132D4D" stroke="#38BDF8"/>
-        <text x="82" y="48" fill="#FFFFFF" fontSize="15" textAnchor="middle">FRONTEND</text>
-        <text x="82" y="67" fill="#94A3B8" fontSize="11" textAnchor="middle">React / TypeScript</text>
-      </g>
-      <rect x="210" y="17" width="145" height="70" rx="12"
-        fill="#132D4D" stroke="#818CF8"/>
-      <text x="282" y="48" fill="#FFFFFF" fontSize="15" textAnchor="middle">CI / CD</text>
-      <text x="282" y="67" fill="#94A3B8" fontSize="11" textAnchor="middle">GitHub Actions</text>
-      <rect x="420" y="17" width="145" height="70" rx="12"
-        fill="#132D4D" stroke="#38BDF8"/>
-      <text x="492" y="48" fill="#FFFFFF" fontSize="15" textAnchor="middle">AWS CLOUD</text>
-      <text x="492" y="67" fill="#94A3B8" fontSize="11" textAnchor="middle">EC2 / S3 / IAM</text>
-      <rect x="630" y="17" width="145" height="70" rx="12"
-        fill="#132D4D" stroke="#34D399"/>
-      <text x="702" y="48" fill="#FFFFFF" fontSize="15" textAnchor="middle">MONITORING</text>
-      <text x="702" y="67" fill="#94A3B8" fontSize="11" textAnchor="middle">CloudWatch</text>
-    </svg>
-    <div style={{color:"#94A3B8",fontSize:"13px"}}>
-      Design → Develop → Automate → Deploy → Monitor
-    </div>
-  </div>
-</>
+     <div style={{ display:'flex', fontSize:10, fontWeight:700, color:'rgba(155,140,210,0.5)', letterSpacing:'3px' }}>
+       TECH STACK
+     </div>
+     <div style={{ display:'flex', flexDirection:'column', gap:14 }}>
+       {categories.map(function(cat) {
+         return (
+           <div key={cat.title} style={{ display:'flex', alignItems:'center', gap:16 }}>
+             <div style={{ display:'flex', fontSize:10, fontWeight:700, color:cat.color, letterSpacing:'1px', width:80 }}>
+               {cat.title.toUpperCase()}
+             </div>
+             <div style={{ display:'flex', flexWrap:'wrap', gap:7 }}>
+               {cat.items.map(function(item) {
+                 return (
+                   <div key={item} style={{
+                     display:'flex', padding:'4px 13px', borderRadius:6,
+                     background:cat.color + '15', border:'1px solid ' + cat.color + '35',
+                     color:'rgba(225,220,255,0.85)', fontSize:12, fontWeight:600,
+                   }}>{item}</div>
+                 );
+               })}
+             </div>
+           </div>
+         );
+       })}
+     </div>
+   </div>
+ );
+})()
 ```
 
----
-
-## 🚀 Featured Projects
-
-### 🌊 Creative Ocean Portfolio
-
-**React • TypeScript • WebGL • GLSL**
-
-- Interactive ocean-inspired portfolio.
-- Custom shaders and immersive scrolling.
-- Creative animations and visual effects.
-
-[View Portfolio](https://github.com/ajit2-kumar-0202/my-portfolio)
-
-### 🍽️ Tazty – Restaurant Partner Platform
-
-**React • TypeScript • Material UI • Axios**
-
-- Restaurant management and order workflows.
-- Role-based dashboards and authentication.
-- Food commerce frontend development.
-
-### ☁️ AWS Cloud Monitoring Dashboard
-
-**React • TypeScript • AWS**
-
-- Cloud monitoring dashboard concept.
-- Infrastructure metrics visualization.
-- Modern SaaS dashboard interface.
-
----
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ajit2-kumar-0202&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ajit2-kumar-0202&layout=compact&theme=tokyonight&hide_border=true)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=ajit2-kumar-0202&theme=tokyonight&hide_border=true)
-
-</div>
-
----
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=ajit2-kumar-0202&theme=tokyo-night&hide_border=true)
-
-</div>
-
----
-
-## 🤝 Connect With Me
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/ajit2-kumar-0202)
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-0EA5E9?style=for-the-badge&logo=vercel)](https://github.com/ajit2-kumar-0202/my-portfolio)
-
-</div>
-
-```aura width=900 height=170
-<>
-  <style>{`
-    @keyframes footerWave {
-      0%,100% { transform:translateY(0px); }
-      50% { transform:translateY(-8px); }
-    }
-    #footer1 { animation:footerWave 4s ease-in-out infinite; }
-  `}</style>
-  <div style={{
-    width:"900px",height:"170px",
-    background:"linear-gradient(120deg,#071827,#101B36,#071827)",
-    border:"1px solid #164E78",borderRadius:"18px",
-    display:"flex",flexDirection:"column",
-    alignItems:"center",justifyContent:"center",gap:"15px"
-  }}>
-    <svg width="900" height="45" viewBox="0 0 900 45">
-      <path id="footer1" d="M0 25 Q110 -5 220 25 T440 25 T660 25 T900 25"
-        fill="none" stroke="#38BDF8" strokeWidth="2"/>
-    </svg>
-    <div style={{color:"#FFFFFF",fontSize:"25px",fontWeight:"bold"}}>
-      KEEP BUILDING. KEEP EXPLORING.
-    </div>
-    <div style={{color:"#38BDF8",fontSize:"14px",letterSpacing:"4px"}}>
-      CODE • CLOUD • CREATE
-    </div>
-  </div>
-</>
-```
-
-<div align="center">
-
-⭐ Thanks for visiting my profile!
-
-</div>
+<br>
+<p align="center"><sub>𝗉𝗈𝗐𝖾𝗋𝖾𝖽 𝖻𝗒 <a href="https://github.com/collectioneur/readme-aura">𝗋𝖾𝖺𝖽𝗆𝖾-𝖺𝗎𝗋𝖺</a></sub></p>
