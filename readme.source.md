@@ -120,22 +120,22 @@
     <rect id="hdr-hline3" x="250" y="156" width="300" height="1" fill="url(#hg-hline)" rx="1" />
   </svg>
   <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', zIndex: 10, gap: 4 }}>
-    <span style={{ fontSize: 64, fontWeight: 900, background: 'linear-gradient(135deg, #ffffff 0%, #d0c0ff 30%, #7ee7ff 55%, #ff88cc 80%, #ffffff 100%)', backgroundClip: 'text', WebkitBackgroundClip: 'text', color: 'transparent', letterSpacing: 10 }}>ACE</span>
-    <span style={{ fontSize: 14, color: '#6a6a8a', fontWeight: 400, letterSpacing: 4, textTransform: 'uppercase', marginTop: 2 }}>Abhishek Anand</span>
-    <span style={{ fontSize: 12, color: '#4a4a6a', fontWeight: 300, letterSpacing: 1.5, marginTop: 6 }}>Low-level Systems Programmer | Performance Engineering | Bare-metal</span>
+    <span style={{ fontSize: 64, fontWeight: 900, background: 'linear-gradient(135deg, #ffffff 0%, #d0c0ff 30%, #7ee7ff 55%, #ff88cc 80%, #ffffff 100%)', backgroundClip: 'text', WebkitBackgroundClip: 'text', color: 'transparent', letterSpacing: 10 }}>Hi, I'm Ajith Kumar 👋</span>
+    <!-- <span style={{ fontSize: 14, color: '#6a6a8a', fontWeight: 400, letterSpacing: 4, textTransform: 'uppercase', marginTop: 2 }}>Abhishek Anand</span> -->
+    <span style={{ fontSize: 12, color: '#4a4a6a', fontWeight: 300, letterSpacing: 1.5, marginTop: 6 }}>Frontend Developer & AWS Cloud Engineer</span>
   </div>
   <div style={{ display: 'flex', gap: 8, marginTop: 22, zIndex: 10 }}>
-    <span style={{ padding: '5px 16px', background: 'rgba(8,6,14,0.7)', color: '#7ee7ff', borderRadius: 14, fontSize: 12, fontWeight: 600, border: '1px solid rgba(120,200,255,0.2)', letterSpacing: 1 }}>OSDEV</span>
-    <span style={{ padding: '5px 16px', background: 'rgba(8,6,14,0.7)', color: '#e8c8ff', borderRadius: 14, fontSize: 12, fontWeight: 600, border: '1px solid rgba(200,120,255,0.2)', letterSpacing: 1 }}>Performance</span>
-    <span style={{ padding: '5px 16px', background: 'rgba(8,6,14,0.7)', color: '#ff88cc', borderRadius: 14, fontSize: 12, fontWeight: 600, border: '1px solid rgba(255,100,180,0.2)', letterSpacing: 1 }}>x86/ARM</span>
-    <span style={{ padding: '5px 16px', background: 'rgba(8,6,14,0.7)', color: '#9ee79e', borderRadius: 14, fontSize: 12, fontWeight: 600, border: '1px solid rgba(120,220,120,0.2)', letterSpacing: 1 }}>open source</span>
+    <span style={{ padding: '5px 16px', background: 'rgba(8,6,14,0.7)', color: '#7ee7ff', borderRadius: 14, fontSize: 12, fontWeight: 600, border: '1px solid rgba(120,200,255,0.2)', letterSpacing: 1 }}>Frontend Developer</span>
+    <span style={{ padding: '5px 16px', background: 'rgba(8,6,14,0.7)', color: '#e8c8ff', borderRadius: 14, fontSize: 12, fontWeight: 600, border: '1px solid rgba(200,120,255,0.2)', letterSpacing: 1 }}>AWS Cloud Engineer</span>
+    <!-- <span style={{ padding: '5px 16px', background: 'rgba(8,6,14,0.7)', color: '#ff88cc', borderRadius: 14, fontSize: 12, fontWeight: 600, border: '1px solid rgba(255,100,180,0.2)', letterSpacing: 1 }}>x86/ARM</span>
+    <span style={{ padding: '5px 16px', background: 'rgba(8,6,14,0.7)', color: '#9ee79e', borderRadius: 14, fontSize: 12, fontWeight: 600, border: '1px solid rgba(120,220,120,0.2)', letterSpacing: 1 }}>open source</span> -->
   </div>
 </div>
 ```
 
 
 ```aura width=800 height=190
-<div style={{ display: 'flex', width: '100%', height: '100%', gap: 14, fontFamily: 'Inter, sans-serif', position: 'relative', overflow: 'hidden', background: '#06060a', borderRadius: 18, padding: 20, border: '1px solid rgba(110,80,220,0.15)' }}>
+<!-- <div style={{ display: 'flex', width: '100%', height: '100%', gap: 14, fontFamily: 'Inter, sans-serif', position: 'relative', overflow: 'hidden', background: '#06060a', borderRadius: 18, padding: 20, border: '1px solid rgba(110,80,220,0.15)' }}>
   <style>
     {`
       @keyframes about-drift-r { 0%, 100% { transform: translate(0, 0); opacity: 0.75; } 50% { transform: translate(35px, -18px); opacity: 1.1; } }
@@ -188,27 +188,27 @@
   </svg>
   <div style={{ display: 'flex', flexDirection: 'column', flex: 1, background: 'rgba(10,8,18,0.7)', borderRadius: 14, padding: 22, border: '1px solid rgba(100,70,200,0.18)', zIndex: 10, justifyContent: 'center' }}>
     <span style={{ fontSize: 10, color: 'rgba(120,200,255,0.7)', textTransform: 'uppercase', letterSpacing: 3, marginBottom: 10, fontWeight: 600 }}>Profile</span>
-    <span style={{ fontSize: 15, fontWeight: 700, color: '#ffffff', marginBottom: 6 }}>Systems Programmer</span>
-    <span style={{ fontSize: 12, color: 'rgba(200,200,230,0.8)', lineHeight: 1.5 }}>Specializing in C, C++ and x86/ARM Assembly for hardware-near optimization.</span>
+    <span style={{ fontSize: 15, fontWeight: 700, color: '#ffffff', marginBottom: 6 }}>Frontend Developer & AWS Cloud Engineer</span>
+    <span style={{ fontSize: 12, color: 'rgba(200,200,230,0.8)', lineHeight: 1.5 }}>Building responsive web applications with React, JavaScript and TypeScript, while working with AWS cloud services and deployment tools.</span>
   </div>
   <div style={{ display: 'flex', flexDirection: 'column', flex: 1, background: 'rgba(10,8,18,0.7)', borderRadius: 14, padding: 22, border: '1px solid rgba(100,70,200,0.18)', zIndex: 10, justifyContent: 'center' }}>
     <span style={{ fontSize: 10, color: 'rgba(200,120,255,0.7)', textTransform: 'uppercase', letterSpacing: 3, marginBottom: 10, fontWeight: 600 }}>Experience</span>
     <div style={{ display: 'flex', flexDirection: 'column', gap: 7 }}>
       <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
         <span style={{ width: 8, height: 8, borderRadius: 4, background: 'linear-gradient(135deg, #7ee7ff, #4080ff)', boxShadow: '0 0 6px rgba(120,200,255,0.5)' }}></span>
-        <span style={{ fontSize: 13, color: '#e0e0f0', fontWeight: 500 }}>System engineer at Matiks</span>
+        <span style={{ fontSize: 13, color: '#e0e0f0', fontWeight: 500 }}>Frontend Developer & AWS Cloud Engineer</span>
       </div>
       <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
         <span style={{ width: 8, height: 8, borderRadius: 4, background: 'linear-gradient(135deg, #e8c8ff, #a060ff)', boxShadow: '0 0 6px rgba(200,120,255,0.5)' }}></span>
-        <span style={{ fontSize: 13, color: '#e0e0f0', fontWeight: 500 }}>dotlottie performance patch</span>
+        <span style={{ fontSize: 13, color: '#e0e0f0', fontWeight: 500 }}>Valar Digital Commerce — Tazty Platform</span>
       </div>
       <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
         <span style={{ width: 8, height: 8, borderRadius: 4, background: 'linear-gradient(135deg, #ff88cc, #ff4080)', boxShadow: '0 0 6px rgba(255,100,180,0.5)' }}></span>
-        <span style={{ fontSize: 13, color: '#e0e0f0', fontWeight: 500 }}>JSI native module creation</span>
+        <span style={{ fontSize: 13, color: '#e0e0f0', fontWeight: 500 }}>React, TypeScript & AWS-based development</span>
       </div>
     </div>
   </div>
-</div>
+</div> -->
 ```
 
 
@@ -265,14 +265,14 @@
     <ellipse id="ts-g5" cx="400" cy="85" rx="90" ry="50" fill="url(#tg5)" />
     <rect id="ts-scan1" x="0" y="34" width="140" height="1" fill="url(#ts-scg)" />
   </svg>
-  <span style={{ padding: '5px 16px', background: 'rgba(8,6,14,0.7)', color: '#7eb8ff', borderRadius: 16, fontSize: 13, fontWeight: 700, border: '1px solid rgba(100,80,220,0.25)', zIndex: 10 }}>C</span>
-  <span style={{ padding: '5px 16px', background: 'rgba(8,6,14,0.7)', color: '#78d4ff', borderRadius: 16, fontSize: 13, fontWeight: 700, border: '1px solid rgba(100,80,220,0.25)', zIndex: 10 }}>C++</span>
-  <span style={{ padding: '5px 16px', background: 'rgba(8,6,14,0.7)', color: '#b8a0ff', borderRadius: 16, fontSize: 13, fontWeight: 700, border: '1px solid rgba(100,80,220,0.25)', zIndex: 10 }}>x86 ASM</span>
-  <span style={{ padding: '5px 16px', background: 'rgba(8,6,14,0.7)', color: '#9ee79e', borderRadius: 16, fontSize: 13, fontWeight: 700, border: '1px solid rgba(100,80,220,0.25)', zIndex: 10 }}>Python</span>
-  <span style={{ padding: '5px 16px', background: 'rgba(8,6,14,0.7)', color: '#ffcc88', borderRadius: 16, fontSize: 13, fontWeight: 700, border: '1px solid rgba(100,80,220,0.25)', zIndex: 10 }}>JavaScript</span>
-  <span style={{ padding: '5px 16px', background: 'rgba(8,6,14,0.7)', color: '#ffb088', borderRadius: 16, fontSize: 13, fontWeight: 700, border: '1px solid rgba(100,80,220,0.25)', zIndex: 10 }}>Rust</span>
-  <span style={{ padding: '5px 16px', background: 'rgba(8,6,14,0.7)', color: '#e8c8ff', borderRadius: 16, fontSize: 13, fontWeight: 700, border: '1px solid rgba(100,80,220,0.25)', zIndex: 10 }}>GLSL</span>
-  <span style={{ padding: '5px 16px', background: 'rgba(8,6,14,0.7)', color: '#7ee7ff', borderRadius: 16, fontSize: 13, fontWeight: 700, border: '1px solid rgba(100,80,220,0.25)', zIndex: 10 }}>OpenGL</span>
+  <span style={{ padding: '5px 16px', background: 'rgba(8,6,14,0.7)', color: '#7eb8ff', borderRadius: 16, fontSize: 13, fontWeight: 700, border: '1px solid rgba(100,80,220,0.25)', zIndex: 10 }}>HTML</span>
+  <span style={{ padding: '5px 16px', background: 'rgba(8,6,14,0.7)', color: '#78d4ff', borderRadius: 16, fontSize: 13, fontWeight: 700, border: '1px solid rgba(100,80,220,0.25)', zIndex: 10 }}>CSS</span>
+  <span style={{ padding: '5px 16px', background: 'rgba(8,6,14,0.7)', color: '#b8a0ff', borderRadius: 16, fontSize: 13, fontWeight: 700, border: '1px solid rgba(100,80,220,0.25)', zIndex: 10 }}>JavaScript</span>
+  <span style={{ padding: '5px 16px', background: 'rgba(8,6,14,0.7)', color: '#9ee79e', borderRadius: 16, fontSize: 13, fontWeight: 700, border: '1px solid rgba(100,80,220,0.25)', zIndex: 10 }}>TypeScript</span>
+  <span style={{ padding: '5px 16px', background: 'rgba(8,6,14,0.7)', color: '#ffcc88', borderRadius: 16, fontSize: 13, fontWeight: 700, border: '1px solid rgba(100,80,220,0.25)', zIndex: 10 }}>React</span>
+  <span style={{ padding: '5px 16px', background: 'rgba(8,6,14,0.7)', color: '#ffb088', borderRadius: 16, fontSize: 13, fontWeight: 700, border: '1px solid rgba(100,80,220,0.25)', zIndex: 10 }}>AWS</span>
+  <span style={{ padding: '5px 16px', background: 'rgba(8,6,14,0.7)', color: '#e8c8ff', borderRadius: 16, fontSize: 13, fontWeight: 700, border: '1px solid rgba(100,80,220,0.25)', zIndex: 10 }}>Docker</span>
+  <span style={{ padding: '5px 16px', background: 'rgba(8,6,14,0.7)', color: '#7ee7ff', borderRadius: 16, fontSize: 13, fontWeight: 700, border: '1px solid rgba(100,80,220,0.25)', zIndex: 10 }}>Linux</span>
 </div>
 ```
 
@@ -372,7 +372,7 @@
 ```
 ![Contribution Calendar](./.github/assets/contribution-calendar.svg "Contribution Calendar")
 
-```aura width=800 height=185 link="https://github.com/acedmicabhishek"
+```aura width=800 height=185 link="https://github.com/ajit2-kumar-0202"
 <div style={{ display: 'flex', width: '100%', height: '100%', gap: 12, fontFamily: 'Inter, sans-serif', position: 'relative', overflow: 'hidden', background: '#06060a', borderRadius: 16, padding: 18, border: '1px solid rgba(110,80,220,0.15)' }}>
   <style>
     {`
@@ -425,32 +425,33 @@
     <circle id="proj-d3" cx="34" cy="175" r="2" fill="rgba(255,120,200,0.7)" />
   </svg>
   <div style={{ display: 'flex', flexDirection: 'column', flex: 1, background: 'rgba(10,8,18,0.7)', borderRadius: 14, padding: 18, border: '1px solid rgba(120,200,255,0.12)', zIndex: 10, justifyContent: 'center' }}>
-    <span style={{ fontSize: 17, fontWeight: 800, color: '#ffffff', marginBottom: 4 }}>BrainDance OS</span>
-    <span style={{ fontSize: 11, color: '#7ee7ff', marginBottom: 6, fontWeight: 600, letterSpacing: 0.5 }}>Custom Operating System</span>
-    <span style={{ fontSize: 11, color: 'rgba(200,200,230,0.75)', lineHeight: 1.4, marginBottom: 10 }}>Ring-0 hybrid OS with bootloader, protected mode kernel, VFS, custom shell, BDFS filesystem, and syscall interface</span>
+    <span style={{ fontSize: 17, fontWeight: 800, color: '#ffffff', marginBottom: 4 }}>Tazty</span>
+    <span style={{ fontSize: 11, color: '#7ee7ff', marginBottom: 6, fontWeight: 600, letterSpacing: 0.5 }}>ONDC Food Commerce Platform</span>
+    <span style={{ fontSize: 11, color: 'rgba(200,200,230,0.75)', lineHeight: 1.4, marginBottom: 10 }}>A restaurant partner and food delivery platform with seller workflows, order management, dashboards, status updates and integrations.</span>
     <div style={{ display: 'flex', gap: 5 }}>
-      <span style={{ padding: '2px 10px', background: 'rgba(120,200,255,0.08)', color: '#7eb8ff', borderRadius: 8, fontSize: 10, fontWeight: 600, border: '1px solid rgba(120,200,255,0.15)' }}>C</span>
-      <span style={{ padding: '2px 10px', background: 'rgba(160,120,255,0.08)', color: '#b8a0ff', borderRadius: 8, fontSize: 10, fontWeight: 600, border: '1px solid rgba(160,120,255,0.15)' }}>x86 ASM</span>
-      <span style={{ padding: '2px 10px', background: 'rgba(120,220,120,0.08)', color: '#9ee79e', borderRadius: 8, fontSize: 10, fontWeight: 600, border: '1px solid rgba(120,220,120,0.15)' }}>NASM</span>
+      <span style={{ padding: '2px 10px', background: 'rgba(120,200,255,0.08)', color: '#7eb8ff', borderRadius: 8, fontSize: 10, fontWeight: 600, border: '1px solid rgba(120,200,255,0.15)' }}>React</span>
+      <span style={{ padding: '2px 10px', background: 'rgba(160,120,255,0.08)', color: '#b8a0ff', borderRadius: 8, fontSize: 10, fontWeight: 600, border: '1px solid rgba(160,120,255,0.15)' }}>TypeScript</span>
+      <span style={{ padding: '2px 10px', background: 'rgba(120,220,120,0.08)', color: '#9ee79e', borderRadius: 8, fontSize: 10, fontWeight: 600, border: '1px solid rgba(120,220,120,0.15)' }}>MUI</span>
     </div>
   </div>
   <div style={{ display: 'flex', flexDirection: 'column', flex: 1, background: 'rgba(10,8,18,0.7)', borderRadius: 14, padding: 18, border: '1px solid rgba(200,120,255,0.12)', zIndex: 10, justifyContent: 'center' }}>
-    <span style={{ fontSize: 17, fontWeight: 800, color: '#ffffff', marginBottom: 4 }}>CAT</span>
-    <span style={{ fontSize: 11, color: '#e8c8ff', marginBottom: 6, fontWeight: 600, letterSpacing: 0.5 }}>LLVM-Based Compiler</span>
-    <span style={{ fontSize: 11, color: 'rgba(200,200,230,0.75)', lineHeight: 1.4, marginBottom: 10 }}>Compiler frontend and IR generator for a statically-typed language, type inference, modular x86/ARM backends</span>
+    <span style={{ fontSize: 17, fontWeight: 800, color: '#ffffff', marginBottom: 4 }}>Personal Portfolio</span>
+    <span style={{ fontSize: 11, color: '#e8c8ff', marginBottom: 6, fontWeight: 600, letterSpacing: 0.5 }}>React + TypeScript Portfolio</span>
+    <span style={{ fontSize: 11, color: 'rgba(200,200,230,0.75)', lineHeight: 1.4, marginBottom: 10 }}>A dark, interactive portfolio built to present frontend development work, projects and technical skills.</span>
     <div style={{ display: 'flex', gap: 5 }}>
-      <span style={{ padding: '2px 10px', background: 'rgba(120,200,255,0.08)', color: '#78d4ff', borderRadius: 8, fontSize: 10, fontWeight: 600, border: '1px solid rgba(120,200,255,0.15)' }}>C++</span>
-      <span style={{ padding: '2px 10px', background: 'rgba(200,160,255,0.08)', color: '#e8c8ff', borderRadius: 8, fontSize: 10, fontWeight: 600, border: '1px solid rgba(200,160,255,0.15)' }}>LLVM</span>
+      <span style={{ padding: '2px 10px', background: 'rgba(120,200,255,0.08)', color: '#78d4ff', borderRadius: 8, fontSize: 10, fontWeight: 600, border: '1px solid rgba(120,200,255,0.15)' }}>React</span>
+      <span style={{ padding: '2px 10px', background: 'rgba(200,160,255,0.08)', color: '#e8c8ff', borderRadius: 8, fontSize: 10, fontWeight: 600, border: '1px solid rgba(200,160,255,0.15)' }}>TypeScript</span>
+      <span style={{ padding: '2px 10px', background: 'rgba(120,220,255,0.08)', color: '#7ee7ff', borderRadius: 8, fontSize: 10, fontWeight: 600, border: '1px solid rgba(120,220,255,0.15)' }}>Vite</span>
     </div>
   </div>
   <div style={{ display: 'flex', flexDirection: 'column', flex: 1, background: 'rgba(10,8,18,0.7)', borderRadius: 14, padding: 18, border: '1px solid rgba(255,100,180,0.12)', zIndex: 10, justifyContent: 'center' }}>
-    <span style={{ fontSize: 17, fontWeight: 800, color: '#ffffff', marginBottom: 4 }}>Calcium 3D</span>
-    <span style={{ fontSize: 11, color: '#ff88cc', marginBottom: 6, fontWeight: 600, letterSpacing: 0.5 }}>Game Engine</span>
-    <span style={{ fontSize: 11, color: 'rgba(200,200,230,0.75)', lineHeight: 1.4, marginBottom: 10 }}>Powerful and lightweight game engine with Forced optimization</span>
+    <span style={{ fontSize: 17, fontWeight: 800, color: '#ffffff', marginBottom: 4 }}>Kanban Board</span>
+    <span style={{ fontSize: 11, color: '#ff88cc', marginBottom: 6, fontWeight: 600, letterSpacing: 0.5 }}>Task Management Application</span>
+    <span style={{ fontSize: 11, color: 'rgba(200,200,230,0.75)', lineHeight: 1.4, marginBottom: 10 }}>A Kanban-style task board built with React, TypeScript and Vite.</span>
     <div style={{ display: 'flex', gap: 5 }}>
-      <span style={{ padding: '2px 10px', background: 'rgba(120,200,255,0.08)', color: '#78d4ff', borderRadius: 8, fontSize: 10, fontWeight: 600, border: '1px solid rgba(120,200,255,0.15)' }}>C++</span>
-      <span style={{ padding: '2px 10px', background: 'rgba(120,220,255,0.08)', color: '#7ee7ff', borderRadius: 8, fontSize: 10, fontWeight: 600, border: '1px solid rgba(120,220,255,0.15)' }}>OpenGL</span>
-      <span style={{ padding: '2px 10px', background: 'rgba(255,200,120,0.08)', color: '#ffcc88', borderRadius: 8, fontSize: 10, fontWeight: 600, border: '1px solid rgba(255,200,120,0.15)' }}>GLSL</span>
+      <span style={{ padding: '2px 10px', background: 'rgba(120,200,255,0.08)', color: '#78d4ff', borderRadius: 8, fontSize: 10, fontWeight: 600, border: '1px solid rgba(120,200,255,0.15)' }}>React</span>
+      <span style={{ padding: '2px 10px', background: 'rgba(120,220,255,0.08)', color: '#7ee7ff', borderRadius: 8, fontSize: 10, fontWeight: 600, border: '1px solid rgba(120,220,255,0.15)' }}>TypeScript</span>
+      <span style={{ padding: '2px 10px', background: 'rgba(255,200,120,0.08)', color: '#ffcc88', borderRadius: 8, fontSize: 10, fontWeight: 600, border: '1px solid rgba(255,200,120,0.15)' }}>Vite</span>
     </div>
   </div>
 </div>
