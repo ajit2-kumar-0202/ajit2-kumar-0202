@@ -291,7 +291,7 @@ function generateSVG(data) {
       ${cols}
     </g>`;
   })();
-  y += statsH + gap;
+  y += statsH + gap; 
 
   // ═══════════════ LANGUAGES ═══════════════
   const langs = (() => {
