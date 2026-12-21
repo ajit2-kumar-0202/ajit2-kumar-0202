@@ -12,26 +12,17 @@ const CARDS = path.join(ROOT, "cards");
 const readJSON = (f) => JSON.parse(fs.readFileSync(path.join(ROOT, f), "utf8"));
 const CFG = readJSON("config.json"), ICONS = readJSON("icons.json");
 const STATIC = process.env.STATIC === "1", CI = !!process.env.GITHUB_ACTIONS;
-const USER =
-  CFG.username === "USERNAME"
+const USER = 
+  CFG.username === "ajit2-kumar-0202"
     ? process.env.GITHUB_REPOSITORY_OWNER || CFG.username
     : CFG.username;
-const BG = "#0F1012",
-  LINE = "#26292E",
-  TEXT = "#F3EEE6",
-  MUTED = "#A29C94",
-  DARK = "#17130F";
-const TAN = "#FF8A3D",
-  BUT = "#FFD45C",
-  SAGE = "#8FD694",
-  BLU = "#FF9EB1";
-const ACC = [TAN, BUT, SAGE, BLU],
-  HEAT = ["#1C1E22", "#2E4429", "#4C7A38", SAGE, BUT, TAN];
+const BG = "#0F1012", LINE = "#26292E", TEXT = "#F3EEE6", MUTED = "#A29C94", DARK = "#17130F";
+const TAN = "#FF8A3D", BUT = "#FFD45C", SAGE = "#8FD694", BLU = "#FF9EB1";
+const ACC = [TAN, BUT, SAGE, BLU], HEAT = ["#1C1E22", "#2E4429", "#4C7A38", SAGE, BUT, TAN];
 const { PI, sin, cos, min, max, sqrt, ceil, floor, log10, hypot } = Math;
 const range = (n) => Array.from({ length: n }, (_, i) => i);
 const sum = (a) => a.reduce((x, y) => x + y, 0);
-const f1 = (n) => n.toFixed(1),
-  f2 = (n) => n.toFixed(2);
+const f1 = (n) => n.toFixed(1), f2 = (n) => n.toFixed(2);
 
 // ---------------------------------------------------------------- dates
 const DAY = 864e5;
@@ -148,25 +139,19 @@ class Card {
   anim(cls, frames, timing, extra = "") {
     if (STATIC) return;
     const body = frames.map(([p, v]) => `${f2(p)}%{${v}}`).join("");
-    this.css.push(
-      `@keyframes ${cls}{${body}}.${cls}{animation:${cls} ${timing};${extra}}`,
-    );
+    this.css.push(`@keyframes ${cls}{${body}}.${cls}{animation:${cls} ${timing};${extra}}`,);
   }
   // SMIL cannot be switched off by CSS, so ship a still twin for reduced motion.
   moving(live, still) {
-    this.add(
-      STATIC ? still : `<g class="mo">${live}</g><g class="st">${still}</g>`,
-    );
+    this.add(STATIC ? still : `<g class="mo">${live}</g><g class="st">${still}</g>`,);
   }
   save(name, sample = false) {
-    if (sample) {
-      const label = "sample data",
-        w = width(label, "m", 12) + 16;
-      this.add(
-        `<rect x="${this.w - w - 14}" y="10" width="${w}" height="20" rx="10" fill="${DARK}" stroke="${TAN}"/>`,
-      );
-      this.t(this.w - 22, 24, label, 12, "m", TAN, "end");
-    }
+    // if (sample) {
+    //   const label = "sample data",
+    //   w = width(label, "m", 12) + 16;
+    //   this.add(`<rect x="${this.w - w - 14}" y="10" width="${w}" height="20" rx="10" fill="${DARK}" stroke="${TAN}"/>`,);
+    //   this.t(this.w - 22, 24, label, 12, "m", TAN, "end");
+    // }
     PENDING.push(
       (async () => {
         let css = (
@@ -176,11 +161,9 @@ class Card {
               .map((k) => face(k, this.chars[k])),
           )
         ).join("");
-        css +=
-          "text{font-kerning:none;font-variant-ligatures:none;white-space:pre}" +
-          this.css.join("");
-        css +=
-          ".st{display:none}@media (prefers-reduced-motion:reduce){*{animation:none!important}.mo{display:none}.st{display:inline}}";
+        css += "text{font-kerning:none;font-variant-ligatures:none;white-space:pre}" +
+        this.css.join("");
+        css += ".st{display:none}@media (prefers-reduced-motion:reduce){*{animation:none!important}.mo{display:none}.st{display:inline}}";
         fs.writeFileSync(
           path.join(CARDS, `${name}.svg`),
           `<svg xmlns="http://www.w3.org/2000/svg" width="${this.w}" height="${this.h}" viewBox="0 0 ${this.w} ${this.h}" role="img" aria-label="${E(this.title)}">` +
@@ -190,39 +173,35 @@ class Card {
     );
   }
 }
-const grad = (id, stops, x2 = 0, y2 = 1) =>
-  `<linearGradient id="${id}" x1="0" y1="0" x2="${x2}" y2="${y2}">${stops.map(([o, c, a]) => `<stop offset="${o}" stop-color="${c}" stop-opacity="${a}"/>`).join("")}</linearGradient>`;
+
+const grad = (id, stops, x2 = 0, y2 = 1) => `<linearGradient id="${id}" x1="0" y1="0" x2="${x2}" y2="${y2}">${stops.map(([o, c, a]) => `<stop offset="${o}" stop-color="${c}" stop-opacity="${a}"/>`).join("")}</linearGradient>`;
+
 function icon(name, cx, cy, size, fill) {
-  if (!ICONS[name])
-    return `<circle cx="${cx}" cy="${cy}" r="${size / 3}" fill="${fill}"/>`;
+  if (!ICONS[name]) return `<circle cx="${cx}" cy="${cy}" r="${size / 3}" fill="${fill}"/>`;
   return `<path transform="translate(${f1(cx - size / 2)} ${f1(cy - size / 2)}) scale(${(size / 24).toFixed(3)})" fill="${fill}" d="${ICONS[name].path}"/>`;
 }
+
 const rgb = (h) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16));
-const hex = (c) =>
-  "#" +
-  c
-    .map((v) =>
-      max(0, min(255, floor(v)))
-        .toString(16)
-        .padStart(2, "0"),
-    )
-    .join("")
-    .toUpperCase();
+const hex = (c) => "#" + c.map((v) => max(0, min(255, floor(v))).toString(16).padStart(2, "0"),).join("").toUpperCase();
+
 const mix = (a, b, t) => {
   const y = rgb(b);
   return hex(rgb(a).map((x, i) => x + (y[i] - x) * t));
 };
+
 const lum = (h) => {
   const [r, g, b] = rgb(h);
   return (0.299 * r + 0.587 * g + 0.114 * b) / 255;
 };
+
 function brand(n, onDark = false) {
   const c = "#" + (ICONS[n]?.hex ?? "555555");
   if (onDark) return lum(c) < 0.3 ? TEXT : c;
   return lum(c) > 0.6 ? mix(c, "#000000", 0.45) : c;
 }
-const jpeg = async (img, size) =>
-  `data:image/jpeg;base64,${(await sharp(img).resize(size, size).jpeg({ quality: 85 }).toBuffer()).toString("base64")}`;
+
+const jpeg = async (img, size) => `data:image/jpeg;base64,${(await sharp(img).resize(size, size).jpeg({ quality: 85 }).toBuffer()).toString("base64")}`;
+
 // small seeded random generator (mulberry32), so output is stable between runs
 function rng(seed) {
   return () => {
@@ -243,6 +222,7 @@ async function http(url, opts = {}) {
   if (!r.ok) throw new Error(`${r.status} ${url}`);
   return r;
 }
+
 async function gql(query, variables) {
   const r = await (
     await http("https://api.github.com/graphql", {
@@ -259,11 +239,9 @@ async function liveData() {
     repositoriesContributedTo(contributionTypes:[COMMIT,ISSUE,PULL_REQUEST,REPOSITORY]){totalCount}
     repositories(first:100,after:$c,ownerAffiliations:OWNER,isFork:false,privacy:PUBLIC){totalCount pageInfo{hasNextPage endCursor}
     nodes{stargazerCount languages(first:10,orderBy:{field:SIZE,direction:DESC}){edges{size node{name color}}}}}}}`;
-  let cursor = null,
-    stars = 0,
-    u;
-  const langs = {},
-    colors = {};
+  let cursor = null, stars = 0, u;
+  const langs = {}, colors = {};
+
   do {
     u = (await gql(base, { u: USER, c: cursor })).user;
     for (const n of u.repositories.nodes) {
@@ -277,13 +255,16 @@ async function liveData() {
       ? u.repositories.pageInfo.endCursor
       : null;
   } while (cursor);
-  const days = {},
-    created = new Date(u.createdAt.slice(0, 10));
+
+  const days = {}, created = new Date(u.createdAt.slice(0, 10));
+
   let commits = 0;
   const q = `query($u:String!,$f:DateTime!,$t:DateTime!){user(login:$u){contributionsCollection(from:$f,to:$t){totalCommitContributions
     contributionCalendar{weeks{contributionDays{date contributionCount}}}}}}`;
+
   for (let y = created.getUTCFullYear(); y <= TODAY.getUTCFullYear(); y++) {
     const end = y === TODAY.getUTCFullYear() ? iso(TODAY) : `${y}-12-31`;
+
     const c = (
       await gql(q, {
         u: USER,
@@ -345,6 +326,7 @@ function sampleData() {
     },
   };
 }
+
 async function getData() {
   if (process.env.GITHUB_TOKEN && USER !== "USERNAME") {
     try {
@@ -379,6 +361,7 @@ async function getAvatar() {
     <path d="M194 210Q230 245 266 210" stroke="${DARK}" stroke-width="8" fill="none"/></svg>`;
   return [await sharp(Buffer.from(svg)).png().toBuffer(), true];
 }
+
 async function getAchievements() {
   if (USER !== "USERNAME") {
     try {

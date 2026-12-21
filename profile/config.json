@@ -1,10 +1,10 @@
 {
   "placeholder": true,
-  "username": "Ajith Kumar",
+  "username": "ajit2-kumar-0202",
   "name": "Ajith Kumar",
-  "roles": ["Full-stack developer", "Problem solver", "Open source learner", "CS undergraduate"],
-  "location": "Your City, India",
-  "college": "B.E. Computer Science, Your College, 2023 to 2027",
+  "roles": ["Frontend developer", "AWS Cloud Engineer"],
+  "location": "Madurai, India",
+  "college": "B.Sc. Computer Science, madurai kamaraj university, 2017 to 2020",
   "learning": "Learning system design and Docker",
   "status": "shipping",
   "chat": [
@@ -14,7 +14,7 @@
     ["Open to work?", "Yes. Internships and collaborations are welcome."]
   ],
   "rings": {
-    "languages + frontend": ["python","javascript","typescript","c","cplusplus","openjdk","html5","css3","react","nextdotjs","tailwindcss","vite"],
+    "languages + frontend": ["javascript","typescript","html5","css3","react","tailwindcss","vite"],
     "backend + data": ["nodedotjs","express","fastapi","flask","django","graphql","mongodb","postgresql","mysql","redis","firebase","supabase"],
     "ml + tooling": ["numpy","pandas","scikitlearn","pytorch","docker","git","github","githubactions","linux","vercel","postman","figma"]
   },
@@ -32,11 +32,12 @@
     "hackerrank": {"solved": 90, "goal": 150}
   },
   "links": {
-    "email": "you@example.com",
-    "linkedin": "https://www.linkedin.com/in/your-handle",
+    "email": "ajit2kumar7890@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/ajith-kumar-410995201/",
     "leetcode": "https://leetcode.com/u/your-handle",
     "codechef": "https://www.codechef.com/users/your-handle",
     "geeksforgeeks": "https://www.geeksforgeeks.org/user/your-handle",
     "hackerrank": "https://www.hackerrank.com/profile/your-handle"
   }
 }
+

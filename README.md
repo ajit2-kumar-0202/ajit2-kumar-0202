@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-<img src="https://komarev.com/ghpvc/?username=Ajith Kumar&amp;color=FF8A3D&amp;style=flat&amp;label=profile+views" alt="Profile views">
+<img src="https://komarev.com/ghpvc/?username=ajit2-kumar-0202&amp;color=FF8A3D&amp;style=flat&amp;label=profile+views" alt="Profile views">
 </p>
 
 <p align="center">
@@ -43,15 +43,15 @@
 </p>
 
 <p align="center">
-<a href="https://github.com/Ajith Kumar/project-one"><img src="profile/cards/project1.svg" width="49%" alt="project-one"></a> <a href="https://github.com/Ajith Kumar/project-two"><img src="profile/cards/project2.svg" width="49%" alt="project-two"></a>
+<a href="https://github.com/ajit2-kumar-0202/project-one"><img src="profile/cards/project1.svg" width="49%" alt="project-one"></a> <a href="https://github.com/ajit2-kumar-0202/project-two"><img src="profile/cards/project2.svg" width="49%" alt="project-two"></a>
 </p>
 
 <p align="center">
-<a href="https://github.com/Ajith Kumar/project-three"><img src="profile/cards/project3.svg" width="49%" alt="project-three"></a> <a href="https://github.com/Ajith Kumar/project-four"><img src="profile/cards/project4.svg" width="49%" alt="project-four"></a>
+<a href="https://github.com/ajit2-kumar-0202/project-three"><img src="profile/cards/project3.svg" width="49%" alt="project-three"></a> <a href="https://github.com/ajit2-kumar-0202/project-four"><img src="profile/cards/project4.svg" width="49%" alt="project-four"></a>
 </p>
 
 <p align="center">
-<a href="mailto:you@example.com"><img src="profile/cards/btn-gmail.svg" width="13.4%" alt="Email"></a><a href="https://www.linkedin.com/in/your-handle"><img src="profile/cards/btn-linkedin.svg" width="13.4%" alt="LinkedIn"></a><a href="https://github.com/Ajith Kumar"><img src="profile/cards/btn-github.svg" width="13.4%" alt="GitHub"></a><a href="https://leetcode.com/u/your-handle"><img src="profile/cards/btn-leetcode.svg" width="13.4%" alt="LeetCode"></a><a href="https://www.codechef.com/users/your-handle"><img src="profile/cards/btn-codechef.svg" width="13.4%" alt="CodeChef"></a><a href="https://www.geeksforgeeks.org/user/your-handle"><img src="profile/cards/btn-geeksforgeeks.svg" width="13.4%" alt="GfG"></a><a href="https://www.hackerrank.com/profile/your-handle"><img src="profile/cards/btn-hackerrank.svg" width="13.4%" alt="HackerRank"></a>
+<a href="mailto:ajit2kumar7890@gmail.com"><img src="profile/cards/btn-gmail.svg" width="13.4%" alt="Email"></a><a href="https://www.linkedin.com/in/ajith-kumar-410995201/"><img src="profile/cards/btn-linkedin.svg" width="13.4%" alt="LinkedIn"></a><a href="https://github.com/ajit2-kumar-0202"><img src="profile/cards/btn-github.svg" width="13.4%" alt="GitHub"></a><a href="https://leetcode.com/u/your-handle"><img src="profile/cards/btn-leetcode.svg" width="13.4%" alt="LeetCode"></a><a href="https://www.codechef.com/users/your-handle"><img src="profile/cards/btn-codechef.svg" width="13.4%" alt="CodeChef"></a><a href="https://www.geeksforgeeks.org/user/your-handle"><img src="profile/cards/btn-geeksforgeeks.svg" width="13.4%" alt="GfG"></a><a href="https://www.hackerrank.com/profile/your-handle"><img src="profile/cards/btn-hackerrank.svg" width="13.4%" alt="HackerRank"></a>
 </p>
 
 <p align="center">
