@@ -1,0 +1,16 @@
+{
+  "name": "profile-cards",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "render": "node render.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "fontkit": "2.0.4",
+    "sharp": "0.33.5",
+    "subset-font": "2.3.0"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "placeholder": true,
+  "username": "Ajith Kumar",
+  "name": "Ajith Kumar",
+  "roles": ["Full-stack developer", "Problem solver", "Open source learner", "CS undergraduate"],
+  "location": "Your City, India",
+  "college": "B.E. Computer Science, Your College, 2023 to 2027",
+  "learning": "Learning system design and Docker",
+  "status": "shipping",
+  "chat": [
+    ["Who are you?", "A developer who likes turning ideas into things people can use."],
+    ["What do you build?", "Web apps end to end: React in front, Python and Node behind."],
+    ["What are you learning?", "System design, containers and writing better tests."],
+    ["Open to work?", "Yes. Internships and collaborations are welcome."]
+  ],
+  "rings": {
+    "languages + frontend": ["python","javascript","typescript","c","cplusplus","openjdk","html5","css3","react","nextdotjs","tailwindcss","vite"],
+    "backend + data": ["nodedotjs","express","fastapi","flask","django","graphql","mongodb","postgresql","mysql","redis","firebase","supabase"],
+    "ml + tooling": ["numpy","pandas","scikitlearn","pytorch","docker","git","github","githubactions","linux","vercel","postman","figma"]
+  },
+  "orbit": ["python","react","nodedotjs","typescript","docker","git","mongodb","cplusplus"],
+  "projects": [
+    {"repo": "project-one", "description": "A one-line description of what this project does and who it helps.", "language": "Python", "tech": ["python","fastapi","postgresql"]},
+    {"repo": "project-two", "description": "A one-line description of what this project does and who it helps.", "language": "TypeScript", "tech": ["react","typescript","tailwindcss"]},
+    {"repo": "project-three", "description": "A one-line description of what this project does and who it helps.", "language": "JavaScript", "tech": ["nodedotjs","express","mongodb"]},
+    {"repo": "project-four", "description": "A one-line description of what this project does and who it helps.", "language": "C++", "tech": ["cplusplus","linux","git"]}
+  ],
+  "coding": {
+    "leetcode": {"solved": 250, "goal": 500},
+    "codechef": {"solved": 120, "goal": 300},
+    "geeksforgeeks": {"solved": 180, "goal": 300},
+    "hackerrank": {"solved": 90, "goal": 150}
+  },
+  "links": {
+    "email": "you@example.com",
+    "linkedin": "https://www.linkedin.com/in/your-handle",
+    "leetcode": "https://leetcode.com/u/your-handle",
+    "codechef": "https://www.codechef.com/users/your-handle",
+    "geeksforgeeks": "https://www.geeksforgeeks.org/user/your-handle",
+    "hackerrank": "https://www.hackerrank.com/profile/your-handle"
+  }
+}
